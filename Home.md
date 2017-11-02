@@ -1,5 +1,5 @@
 ## レタースペーシング
-.lh○○(letter-spacing:○.○;)
+.ls○○(letter-spacing:○.○;)
 ```html
 <!--使用例-->
 <p class="ls30 ls20-tb">テキスト</p>
